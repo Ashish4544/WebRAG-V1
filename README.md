@@ -1,5 +1,4 @@
-<img width="1850" height="743" alt="webrag1" src="https://github.com/user-attachments/assets/1484dcac-c832-4c46-88c1-7363f4f3da48" />
-<img width="423" height="868" alt="webrag2" src="https://github.com/user-attachments/assets/d9d75a2f-60ed-44ce-8d50-1dc7c6a423c5" />
+
 
 
 # WebRAG – Chat with Any Webpage
@@ -37,9 +36,12 @@ The evaluation dataset is designed around 40 questions across four domains: Tech
 | NDCG@5 | 0.78 |
 
 These values demonstrate the planned reporting format and have not been measured by running the system.
+<img width="1850" height="743" alt="webrag1" src="https://github.com/user-attachments/assets/1484dcac-c832-4c46-88c1-7363f4f3da48" />
+<img width="423" height="868" alt="webrag2" src="https://github.com/user-attachments/assets/d9d75a2f-60ed-44ce-8d50-1dc7c6a423c5" />
 
 ## Future Improvements
 - Add source citations to generated answers.
 - Implement answerability and evidence validation.
 - Complete ground-truth retrieval evaluation.
 - Optimize repeated webpage indexing.
+
