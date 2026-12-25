@@ -1,4 +1,9 @@
+<img width="1850" height="743" alt="webrag1" src="https://github.com/user-attachments/assets/1484dcac-c832-4c46-88c1-7363f4f3da48" />
+<img width="423" height="868" alt="webrag2" src="https://github.com/user-attachments/assets/d9d75a2f-60ed-44ce-8d50-1dc7c6a423c5" />
+
+
 # WebRAG – Chat with Any Webpage
+
 
 WebRAG is a Chrome extension that allows users to chat with the webpage they are currently viewing. It uses Retrieval-Augmented Generation (RAG) to retrieve relevant content and generate context-aware answers.
 
