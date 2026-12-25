@@ -1,0 +1,218 @@
+{
+    "technology": {
+        "questions": [
+            {
+                "id": "T01",
+                "type": "factual",
+                "question": "What are the two main components of the Transformer encoder-decoder architecture?"
+            },
+            {
+                "id": "T02",
+                "type": "factual",
+                "question": "What are the two primary sub-layers present in each encoder layer?"
+            },
+            {
+                "id": "T03",
+                "type": "factual",
+                "question": "What is the purpose of masked self-attention in the Transformer decoder?"
+            },
+            {
+                "id": "T04",
+                "type": "factual",
+                "question": "What are Query, Key and Value matrices, and how are they obtained from the input sequence?"
+            },
+            {
+                "id": "T05",
+                "type": "factual",
+                "question": "Why is positional encoding required in Transformer models?"
+            },
+            {
+                "id": "T06",
+                "type": "multi_hop",
+                "question": "How does the decoder use both encoder representations and previously generated tokens to produce an output sequence?"
+            },
+            {
+                "id": "T07",
+                "type": "multi_hop",
+                "question": "How do multi-head attention and positional encoding contribute differently to understanding relationships within an input sequence?"
+            },
+            {
+                "id": "T08",
+                "type": "detailed",
+                "question": "Explain the scaled dot-product attention mechanism, including the role of the scaling factor."
+            },
+            {
+                "id": "T09",
+                "type": "detailed",
+                "question": "How do residual connections and layer normalization contribute to stable Transformer training?"
+            },
+            {
+                "id": "T10",
+                "type": "unanswerable",
+                "question": "What is the exact number of parameters in the Transformer model described in this article?"
+            }
+        ]
+    },
+    "healthcare": {
+        "questions": [
+            {
+                "id": "H01",
+                "type": "factual",
+                "question": "How does WHO define physical activity?"
+            },
+            {
+                "id": "H02",
+                "type": "factual",
+                "question": "What percentage of adults globally do not meet the recommended physical activity levels?"
+            },
+            {
+                "id": "H03",
+                "type": "factual",
+                "question": "What is the global target for reducing physical inactivity by 2030?"
+            },
+            {
+                "id": "H04",
+                "type": "factual",
+                "question": "What is the estimated increase in the risk of death among insufficiently active people?"
+            },
+            {
+                "id": "H05",
+                "type": "factual",
+                "question": "How many minutes of moderate-intensity physical activity per week are recommended for adults?"
+            },
+            {
+                "id": "H06",
+                "type": "multi_hop",
+                "question": "How does regular physical activity benefit both children and adults in terms of physical and mental health?"
+            },
+            {
+                "id": "H07",
+                "type": "multi_hop",
+                "question": "How does sedentary behaviour affect health differently in children and adults?"
+            },
+            {
+                "id": "H08",
+                "type": "detailed",
+                "question": "Explain the global trends in physical inactivity among adults between 2010 and 2022, including the projection for 2030."
+            },
+            {
+                "id": "H09",
+                "type": "detailed",
+                "question": "What measures does WHO recommend to governments and communities to increase physical activity levels?"
+            },
+            {
+                "id": "H10",
+                "type": "unanswerable",
+                "question": "Which country has the highest percentage of physically inactive adults according to this fact sheet?"
+            }
+        ]
+    },
+    "ai_research": {
+        "questions": [
+            {
+                "id": "R01",
+                "type": "factual",
+                "question": "What problem in conventional length-based chunking does the STAIR paper attempt to address?"
+            },
+            {
+                "id": "R02",
+                "type": "factual",
+                "question": "What does STAIR stand for?"
+            },
+            {
+                "id": "R03",
+                "type": "factual",
+                "question": "What is the SearchTome benchmark, and how many books and domains does it contain?"
+            },
+            {
+                "id": "R04",
+                "type": "factual",
+                "question": "What Recall@1 score does STAIR achieve on the SearchTome benchmark?"
+            },
+            {
+                "id": "R05",
+                "type": "factual",
+                "question": "Which retrieval baseline achieves the closest performance to STAIR according to the paper?"
+            },
+            {
+                "id": "R06",
+                "type": "multi_hop",
+                "question": "How does using a table of contents help STAIR improve retrieval compared with conventional length-based chunking?"
+            },
+            {
+                "id": "R07",
+                "type": "multi_hop",
+                "question": "How does the paper connect document structure, semantic coherence and reduced hallucination in information retrieval?"
+            },
+            {
+                "id": "R08",
+                "type": "detailed",
+                "question": "Explain the motivation behind SearchTome and how its benchmark data is organized."
+            },
+            {
+                "id": "R09",
+                "type": "detailed",
+                "question": "Describe the experimental comparison between STAIR, DSI, BM25, DPR and out-of-the-box Mistral."
+            },
+            {
+                "id": "R10",
+                "type": "unanswerable",
+                "question": "What exact GPU model was used for every experiment in the paper?"
+            }
+        ]
+    },
+    "ecommerce": {
+        "questions": [
+            {
+                "id": "E01",
+                "type": "factual",
+                "question": "What processor powers the Samsung Galaxy Z Fold8 Ultra?"
+            },
+            {
+                "id": "E02",
+                "type": "factual",
+                "question": "What is the battery capacity of the device?"
+            },
+            {
+                "id": "E03",
+                "type": "factual",
+                "question": "What are the RAM and internal storage configurations?"
+            },
+            {
+                "id": "E04",
+                "type": "factual",
+                "question": "What is the resolution of the main rear camera?"
+            },
+            {
+                "id": "E05",
+                "type": "factual",
+                "question": "What is the screen size and refresh rate of the main display?"
+            },
+            {
+                "id": "E06",
+                "type": "multi_hop",
+                "question": "How do the processor and RAM contribute to the phone's multitasking and gaming capabilities, according to the product description?"
+            },
+            {
+                "id": "E07",
+                "type": "multi_hop",
+                "question": "What camera upgrades does the Galaxy Z Fold8 Ultra offer over the Galaxy Z Fold7?"
+            },
+            {
+                "id": "E08",
+                "type": "detailed",
+                "question": "Describe the phone's display features, including brightness, resolution, display technology and refresh rate."
+            },
+            {
+                "id": "E09",
+                "type": "detailed",
+                "question": "What AI-powered features does Samsung provide on this device, and how are they intended to improve productivity and photography?"
+            },
+            {
+                "id": "E10",
+                "type": "unanswerable",
+                "question": "What Geekbench 6 multi-core score did the Galaxy Z Fold8 Ultra achieve in independent benchmark testing?"
+            }
+        ]
+    }
+}
